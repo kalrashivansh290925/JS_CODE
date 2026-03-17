@@ -98,4 +98,4 @@
 //  After changing the inner html statement- 'Hello coder <strong style="display: none"> army</strong>'
 document.getElementById('first').innerText // 'Hello coder'
 document.getElementById('first').textContent  // 'Hello coder army'
-document.getElementById('first').innerHTML  // 'Hello coder <strong style="display: none"> army</strong>'
+document.getElementById('first').innerHTML  // 'Hello coder <strong style="display: none"> army</strong>

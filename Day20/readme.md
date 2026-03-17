@@ -64,4 +64,4 @@ Note that, accessing class of html in js may as obj.class may confuse it with cl
 
     iv. Sibling Nodes: 
     Methods: elements.nextSibling, element.previousSibling,
-    Element Sibling: element.nextSibling, element.previousElementSibling
+    Element Sibling:  element.nextSibling, element.previousElementSibling
