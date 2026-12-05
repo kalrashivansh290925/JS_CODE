@@ -1,0 +1,35 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(23, 95, 111);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#root{
+    background-color: rgb(192, 232, 255);
+    padding: 20px 100px;
+    border-radius: 10px;
+}
+
+#first{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#second{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+button{
+    background-color: aquamarine;
+    padding: 4px;
+    font-size: medium;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    display: block;
+    margin: 20px auto;
+}

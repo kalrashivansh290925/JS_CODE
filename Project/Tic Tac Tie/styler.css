@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.board {
+    width: 330px;
+    height: 330px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 8px;
+    margin: auto;
+
+    background: #1e1e2f;
+}
+
+.cell {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2d2d44;
+    color: #ffffff;
+
+    font-size: 55px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.cell:hover {
+    background: #3b3b59;
+    transform: scale(1.03);
+}
+
+.cell:active {
+    transform: scale(0.97);
+}
+
+#restart {
+    margin-top: 25px;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #4caf50;
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#restart:hover {
+    background: #43a047;
+    transform: scale(1.05);
+}
+
+.winning-msg {
+    margin-top: 20px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    min-height: 30px;
+}

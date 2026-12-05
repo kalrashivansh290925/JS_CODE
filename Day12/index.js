@@ -83,7 +83,11 @@ let obj = {
 
 function fun(obj){
     console.log(obj.name, obj.amount)
+    p=Boolean(0);
+    return(20,"shiva",[1,3,3,4],{a:12, b:34}, Number(p)); // Note that return statement can return any dtype but we can not return multiple values, on using commas, the target is the last one only
 }
+// When you return an object/array, JavaScript returns a reference to that object, not a completely new copy.
+// return() stops the function. And hence only one return statement can be use in a function.
 function fun1({age, amount}){
     console.log(age, amount);
     

@@ -34,7 +34,7 @@
 // {
 //     console.log("shivansh");
 // }
-// console.log(i);
+// console.log(i); // no error, should show error bcz i was defined locally.
 
 // for(let i=0; i<5; i++)
 // {
@@ -50,9 +50,9 @@
 // let amount = 20;//global scope
 
 // console.log(a); // Gives error on using variable before defining 
-// console.log(c); // Gives undefined but no error 
-// const a = 20;
-// var c = 10;
+console.log(c); // Gives undefined but no error 
+const a = 20;
+var c = 10; // This is because the in declaring with var the bariable gets stored in the global variable and considered that the variable goes up of the page.
 
 // greet(); // In this syntax when function is defined, it can be called before declaring
 // function greet()
@@ -61,7 +61,7 @@
 // }
 // greet();
 
-//   // In this syntax function can not be called before declaring
+  // In this syntax function can not be called before declaring
 // const meet = function(){
 //     console.log("Hello meet");
 // }

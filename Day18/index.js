@@ -28,14 +28,14 @@ the context in which the current code is being executed*/
 // This will bw undefined inside a function
 
 
-// "use strict"
-// function greet(){
-//     console.log(this);
-// };
+"use strict"
+function greet(){
+    console.log(this);
+};
 
-// greet();
-// globalThis.greet();
-// window.greet();
+greet();
+globalThis.greet();
+window.greet();
 
 
 // // *****3: Inside a method (object context)

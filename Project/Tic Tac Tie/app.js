@@ -30,6 +30,7 @@ function checkWin() {
 let printer =  (event) => {
 
     let element = event.target;
+    console.log(element.id)
         // element.innerHTML = "O";
     if(board_array[element.id] === "E"){
 
@@ -74,11 +75,11 @@ const restart = document.getElementById('restart');
 
 restart.addEventListener('click', () => {
     
-    const cell = document.getElementsByClassName('cell');
-
+    const cell = document.getElementsByClassName('cell'); // Before storing it as an array in the step Array.from(cell)... cell stores the different elements as a html collection.
+    console.log(typeof cell); // Note that type of cell is HTML collection primarily.
     // let arr = new Array(cell);
     
-    Array.from(cell).forEach((value)=>{
+    Array.from(cell).forEach((value)=>{ // Turning HTML collection into an array allowing to use array methods over it and here iterating over it. 
         value.innerHTML= "";
 })
 

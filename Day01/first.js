@@ -28,10 +28,10 @@
 // console.log()
 // let x=false;
 // console.log(typeof String(x));
-// let y= "";
-// console.log(Number(y));
+let y;
+console.log(y);
 
-// console.log(((6*(3+18))/6)-9);
+console.log(((6*(3+18))/6)-9);
 //Divide Multiply LtoR
 //Add SUb LtoR
 

@@ -12,4 +12,6 @@ user2.__proto__ = user1;
 console.log(user2.name);
 console.log(user2.amount);
 console.log(user1.name, user2.amount, user2.age);
-console.log(Array.prototype.__proto__.__proto__);
+console.log(Array.prototype);
+console.log(user2.__proto__);
+console.log(user1.__proto__)

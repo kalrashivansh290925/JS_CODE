@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AstroVision | Discover Your Destiny</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href=".\style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav>
+        <div class="logo">
+          <i class="fa-solid fa-moon"></i>
+
+          <span>AstroVision</span>
+        </div>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+
+          <li><a href="#">About</a></li>
+
+          <li><a href="#">Zodiac</a></li>
+
+          <li><a href="#">Prediction</a></li>
+
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <a href="#form">
+          <button>Get Started</button>
+        </a>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>
+          Discover What The Stars <br />
+
+          Have Planned For You
+        </h1>
+
+        <p>
+          Enter your birth details and unlock personalized astrology insights
+          instantly.
+        </p>
+
+        <a href="#form">
+          <button>Reveal My Destiny</button>
+        </a>
+      </div>
+
+      <div class="hero-image">
+        <img src="moon.png" alt="moon" />
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about">
+      <h2>Why Astrology?</h2>
+
+      <p>
+        Astrology is the ancient science of understanding how celestial bodies
+        influence our personality, career, relationships and life journey.
+      </p>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features">
+      <div class="card">
+        <i class="fa-solid fa-star"></i>
+
+        <h3>Accurate</h3>
+
+        <p>Smart zodiac calculation based on DOB.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-shield"></i>
+
+        <h3>Secure</h3>
+
+        <p>Your information stays private.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-bolt"></i>
+
+        <h3>Instant</h3>
+
+        <p>Receive your prediction within seconds.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-heart"></i>
+
+        <h3>Personalized</h3>
+
+        <p>Unique horoscope generated just for you.</p>
+      </div>
+    </section>
+
+    <!-- ================= ZODIAC ================= -->
+
+    <section class="zodiac">
+      <h2>Explore Zodiac Signs</h2>
+
+      <div class="zodiac-grid">
+        <div class="zodiac-card">♈ Aries</div>
+
+        <div class="zodiac-card">♉ Taurus</div>
+
+        <div class="zodiac-card">♊ Gemini</div>
+
+        <div class="zodiac-card">♋ Cancer</div>
+
+        <div class="zodiac-card">♌ Leo</div>
+
+        <div class="zodiac-card">♍ Virgo</div>
+
+        <div class="zodiac-card">♎ Libra</div>
+
+        <div class="zodiac-card">♏ Scorpio</div>
+
+        <div class="zodiac-card">♐ Sagittarius</div>
+
+        <div class="zodiac-card">♑ Capricorn</div>
+
+        <div class="zodiac-card">♒ Aquarius</div>
+
+        <div class="zodiac-card">♓ Pisces</div>
+      </div>
+    </section>
+
+    <!-- ================= FORM ================= -->
+
+    <section id="form" class="prediction">
+      <h2>Reveal Your Horoscope</h2>
+
+      <form>
+        <input type="text" placeholder="First Name" required />
+
+        <input type="text" placeholder="Surname" required />
+
+        <select required>
+          <option>Date</option>
+
+          <script>
+            for (let i = 1; i <= 31; i++) {
+              document.write(`<option>${i}</option>`);
+            }
+          </script>
+        </select>
+
+        <select required>
+          <option>Month</option>
+
+          <option>January</option>
+
+          <option>February</option>
+
+          <option>March</option>
+
+          <option>April</option>
+
+          <option>May</option>
+
+          <option>June</option>
+
+          <option>July</option>
+
+          <option>August</option>
+
+          <option>September</option>
+
+          <option>October</option>
+
+          <option>November</option>
+
+          <option>December</option>
+        </select>
+
+        <select required>
+          <option>Year</option>
+
+          <script>
+            for (let i = 2026; i >= 1950; i--) {
+              document.write(`<option>${i}</option>`);
+            }
+          </script>
+        </select>
+
+        <button type="submit">🔮 Reveal My Destiny</button>
+      </form>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+
+    <section class="testimonials">
+      <h2>What Our Users Say</h2>
+
+      <div class="review">
+        <p>★★★★★</p>
+
+        <p>
+          "The interface is beautiful and the predictions are surprisingly
+          accurate."
+        </p>
+
+        <h4>- Rahul</h4>
+      </div>
+
+      <div class="review">
+        <p>★★★★★</p>
+
+        <p>"I love how simple yet premium this website feels."</p>
+
+        <h4>- Sneha</h4>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div>
+        <h3>AstroVision</h3>
+
+        <p>Unlock your future through the wisdom of the stars.</p>
+      </div>
+
+      <div>
+        <p>© 2026 AstroVision</p>
+      </div>
+    </footer>
+
+    <script src="first.js"></script>
+  </body>
+</html>

@@ -54,7 +54,7 @@ body {
 
 #winMsg {
     padding: 5px;
-    /* background: linear-gradient(135deg, #b2c835) ; */
+    background: linear-gradient(135deg, #b2c835);
     border-radius: 10px;
     margin-top: 10px;
     color: #5938ff;

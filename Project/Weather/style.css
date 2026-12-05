@@ -1,0 +1,83 @@
+* {
+    margin:0px;
+    padding:0px;
+}
+
+#backGround {
+    height: 100vh;
+    margin:0px;
+    padding:0px;
+    /* background-color: darkblue; */
+    background: linear-gradient(135deg,darkblue, #359cc8);
+    justify-content: center;
+    text-align: center;
+    display:flex;
+    align-items: center;
+}
+
+.container {
+    align-items: center;
+    height: 500px;
+    width: 400px;
+    background: linear-gradient(rgb(228, 194, 181), rgb(205, 81, 149, 0.7));
+    /* background-color: rgb(205, 81, 149, 0.7); */
+    border-radius: 5px;
+    justify-content: center;
+}
+
+#location {
+    height: 40px;
+    width: 300px;
+    background: hsla(180, 33%, 99%, 0.7);
+    margin-top: 100px;
+    border-radius: 5px;
+    border-color: rgb(98, 98, 230);
+    border-style: double;
+    padding-left: 5px;
+    border-left: 5px;
+    border-right: 5px;
+    cursor: text;
+    vertical-align: middle;
+}
+
+h1{
+    margin-top: 50px;
+    font-size: 40px;
+    font-weight: bolder;
+    /* text-shadow: ; */
+    text-shadow:5px 5px 10px rgba(16, 17, 56, 0.5);
+    color: white
+}
+
+button {
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    width: 170px;
+    height: 50px;
+    background-color: rgb(34, 133, 133);
+    font-size: 20px;
+    border-radius: 5px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    width: 170px;
+    height: 50px;
+    background-color: rgb(28, 102, 102);
+    font-size: 20px;
+    border-radius: 5px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 50px;
+    color: whitesmoke;
+    font: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
